@@ -175,3 +175,8 @@
 - [seo-audit-skill](https://github.com/seo-skills/seo-audit-skill)
 - [superseo-skills](https://github.com/inhouseseo/superseo-skills)
 - [Google-SEOs.skill](https://github.com/zlbigger/Google-SEOs.skill)
+- [claude-seo](https://github.com/AgriciDaniel/claude-seo)
+- [geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude)
+- [claude-blog](https://github.com/AgriciDaniel/claude-blog)
+- [localseoskills](https://github.com/garrettjsmith/localseoskills)
+- [seo-skill](https://github.com/aevans-eng/seo-skill)
