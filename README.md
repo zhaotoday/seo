@@ -180,3 +180,4 @@
 - [claude-blog](https://github.com/AgriciDaniel/claude-blog)
 - [localseoskills](https://github.com/garrettjsmith/localseoskills)
 - [seo-skill](https://github.com/aevans-eng/seo-skill)
+- [beyondseo](https://github.com/beyondtahir/beyondseo)
