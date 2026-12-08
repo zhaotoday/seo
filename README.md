@@ -182,3 +182,4 @@
 - [seo-skill](https://github.com/aevans-eng/seo-skill)
 - [beyondseo](https://github.com/beyondtahir/beyondseo)
 - [seo-skills](https://github.com/everyinfra/seo-skills)
+- [Illyism/seo-skills](https://github.com/Illyism/seo-skills)
